@@ -1,1 +1,1 @@
-# adivina_el_numero
+# Minijuego dentro de la terminal donde el usuario adivina un numero aleatorio del 1 al 100 con diferentes niveles de dificultad y pistas de caliente/frío. Permite volver a jugar sin tener que ejecutar el programa de nuevo.
